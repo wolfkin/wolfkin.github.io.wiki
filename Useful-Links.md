@@ -18,3 +18,7 @@
 
 
 #JavaScript Libraries
+
+#Miscellaneous Links
+
+1. [Humans.txt](http://humanstxt.org/) - an alternative to Robots.txt. This is an idea that making a txt file to put your authorship. Brilliant. Wish I'd used it.
